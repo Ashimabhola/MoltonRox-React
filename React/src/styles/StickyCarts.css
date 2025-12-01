@@ -1,0 +1,33 @@
+.sticky-cart {
+  position: fixed;          
+  bottom: 0;                
+  width: 93%;               
+  left: 50%;              
+  transform: translateX(-50%);
+  background-color: #d4af37;
+  padding: 15px 0;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.1);
+  z-index: 10;             
+  margin-bottom:10px;  
+}
+
+.sticky-cart button {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  margin-top:10px;
+  margin-bottom:10px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.sticky-cart button:hover {
+  background-color: #555;
+  transform: scale(1.05);
+}
